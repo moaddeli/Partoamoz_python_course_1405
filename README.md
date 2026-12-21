@@ -1,0 +1,1 @@
+# Partoamoz_python_course_1405
