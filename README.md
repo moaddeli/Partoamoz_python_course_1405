@@ -15,3 +15,9 @@ Visit the official [Visual Studio Code Downloads](https://code.visualstudio.com/
 ### Jupyter
 
 Visit the official [Jupyter Installation](https://jupyter.org/install) page and follow the installation instructions (using `pip`) for your operating system (Windows, macOS, or Linux).
+
+## Lessons
+
+- [Lesson 1: Python Basics — Calculator, Operators, Math & Variables](lessons/lec1.ipynb)
+- [Lesson 2: Built-In Types — Simple Values](lessons/lec2.ipynb)
+- [Lesson 3: Introspection](lessons/lec3.ipynb)
