@@ -21,3 +21,7 @@ Visit the official [Jupyter Installation](https://jupyter.org/install) page and 
 - [Lesson 1: Python Basics — Calculator, Operators, Math & Variables](lessons/lec1.ipynb)
 - [Lesson 2: Built-In Types — Simple Values](lessons/lec2.ipynb)
 - [Lesson 3: Introspection](lessons/lec3.ipynb)
+- [Lesson 4: Built-In Data Structures](lessons/lec4.ipynb)
+- [Lesson 5: Control Flow](lessons/lec5.ipynb)
+- [Lesson 6: Passing Arguments, Copying Objects, Equality & Identity](lessons/lec6.ipynb)
+- [Lesson 7: Defining and Using Functions](lessons/lec7.ipynb)
